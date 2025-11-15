@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="ja">
+        <title>calc</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="index.js"></script>
+
+    </head>
+    <body>
+    <div id="cen">
+       <div class="wrapper">
+        <!--<h3 id="header"> hello webCalc</h3>-->
+        <input type="text"/><br />
+        <button onclick="update('')">CLR</button>
+        <button onclick="invert()" >+/-</button>
+        <button onclick="append( '%' )" >%</button>
+        <button class="item" onclick="append( '/' )" >/</button><br/>
+        <button onclick="append( '7' )" >7</button>
+        <button onclick="append( '8' )" >8</button>
+        <button onclick="append( '9' )" >9</button>
+        <button class="item" onclick="append( '*' )" >*</button><br/>
+        <button onclick="append( '4' )" >4</button>
+        <button onclick="append( '5' )" >5</button>
+        <button onclick="append( '6' )" >6</button>
+         <button class="item" onclick="append( '-' )" >-</button><br/>
+
+        <button onclick="append( '1' )" >1</button>
+        <button onclick="append( '2' )" >2</button>
+        <button onclick="append( '3' )" >3</button>
+         <button class="item" onclick="append( '+' )" >+</button><br/>
+       
+        
+        <button id="zero" onclick="append( '0' )" >0</button>
+        <button onclick="append( '.' )" >.</button>
+        <button class="item" onclick="calc()">=</button>
+       
+
+        <!--<button onclick="append( '/' )" >/</button><br/>
+        <button onclick="append( '**' )" >^</button>
+        <button onclick="append( '**0.5' )" >√</button>
+       
+        <button onclick="update('')">CLR</button>-->
+       </div>
+       <div id="history"></div>
+    </div>
+    </body>   
+</html>

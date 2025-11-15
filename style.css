@@ -1,0 +1,70 @@
+
+
+#cen{
+    margin: 0 auto;
+}
+
+
+
+button{
+
+    width:100px;
+    height: 100px;
+    color: black;
+   border-radius: 30%;
+   background-color: rgb(120, 115, 115);
+   color: white;
+   font-size: 20px;
+
+}
+
+input{
+    animation: colors 2s infinite ease-in-out; 
+    font-size: 50px;
+    text-align: right;
+    width: 410px;
+    height: 100px;
+    margin-bottom: 10px;
+    
+}
+
+@keyframes colors {
+    0% {
+      color: red;
+    }
+    50% {
+      color: magenta;
+    }
+    100% {
+      color: green;
+    }
+}
+
+#header{
+    font-size: 50px;
+    color: red;
+    text-shadow: 2px 2px 15px yellow;
+    margin: auto;
+    display: block;
+    width: 7em;
+    animation: colors 2s infinite ease-in-out; 
+}
+
+#zero{
+     width:200px;
+    height: 100px;
+}
+
+#cen {
+    display: block;
+    text-align: center;
+}
+
+.wrapper {
+    display: block;
+    text-align: center;
+}
+
+.item{
+    background-color: orange;
+}
